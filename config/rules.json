@@ -1,0 +1,209 @@
+{
+  "profiles": {
+    "academic": {
+      "description": "Academic talks, thesis/proposal defenses, paper presentations",
+      "max_weighted_chars": 340,
+      "max_rounded_cards": 4,
+      "allow_question_titles": false,
+      "allow_kpi_row": false,
+      "allow_table_checkmarks": true,
+      "allow_table_metric_arrows": true,
+      "allow_math_arrows": true,
+      "allow_flow_arrows": true,
+      "monotony_streak": 3
+    },
+    "modeling": {
+      "description": "Mathematical modeling, algorithm/engineering benchmark reports",
+      "max_weighted_chars": 360,
+      "max_rounded_cards": 4,
+      "allow_question_titles": false,
+      "allow_kpi_row": false,
+      "allow_table_checkmarks": true,
+      "allow_table_metric_arrows": true,
+      "allow_math_arrows": true,
+      "allow_flow_arrows": true,
+      "monotony_streak": 3
+    },
+    "business": {
+      "description": "Executive briefings, product/project reviews, commercial decks",
+      "max_weighted_chars": 300,
+      "max_rounded_cards": 5,
+      "allow_question_titles": true,
+      "allow_kpi_row": true,
+      "allow_table_checkmarks": true,
+      "allow_table_metric_arrows": true,
+      "allow_math_arrows": true,
+      "allow_flow_arrows": true,
+      "monotony_streak": 3
+    },
+    "teaching": {
+      "description": "Courseware, lectures, tutorials, guided classroom slides",
+      "max_weighted_chars": 340,
+      "max_rounded_cards": 5,
+      "allow_question_titles": true,
+      "allow_kpi_row": false,
+      "allow_table_checkmarks": true,
+      "allow_table_metric_arrows": true,
+      "allow_math_arrows": true,
+      "allow_flow_arrows": true,
+      "monotony_streak": 4
+    }
+  },
+  "phrases": {
+    "error_hype": [
+      "全面碾压",
+      "断崖式领先",
+      "降维打击",
+      "划时代突破",
+      "颠覆性革命",
+      "game-changer",
+      "unparalleled breakthrough"
+    ],
+    "warning_buzzwords": [
+      "赋能",
+      "深度赋能",
+      "闭环",
+      "抓手",
+      "全方位",
+      "一站式",
+      "全链路",
+      "全维度",
+      "颠覆性",
+      "划时代",
+      "无缝衔接",
+      "痛点直击",
+      "核心壁垒",
+      "重磅",
+      "碾压",
+      "断崖式",
+      "暴跌",
+      "暴涨",
+      "直降",
+      "惊艳",
+      "完美解决",
+      "极度稳健",
+      "彻底杜绝",
+      "十拿九稳",
+      "高光",
+      "最出彩",
+      "核心洞察",
+      "价值升华",
+      "revolutionize",
+      "seamlessly",
+      "cutting-edge",
+      "unparalleled",
+      "delve into",
+      "holistic approach",
+      "synergy"
+    ],
+    "warning_tour_guide": [
+      "看左图",
+      "看右图",
+      "先看左图",
+      "再看右图",
+      "先看上表",
+      "再看下表",
+      "一图看懂",
+      "一页看懂",
+      "一句话总结",
+      "一句话结论",
+      "直接看结论",
+      "综上所述",
+      "不难发现",
+      "显而易见",
+      "众所周知",
+      "值得一提的是"
+    ]
+  },
+  "domain_exemptions": {
+    "闭环": [
+      "闭环控制",
+      "闭环系统",
+      "闭环反馈",
+      "闭环传递函数",
+      "闭环极点",
+      "闭环稳定",
+      "闭环增益",
+      "闭环响应",
+      "闭环仿真",
+      "闭环测试"
+    ]
+  },
+  "formulaic_patterns": [
+    {
+      "name": "not_only_but_also",
+      "pattern": "不仅.{1,25}(而且|更|还)",
+      "label": "不仅……更/而且……"
+    },
+    {
+      "name": "from_to_rhetoric",
+      "pattern": "从.{1,16}到.{1,16}的(跨越|跃升|转变|升级)",
+      "label": "从……到……的跨越/跃升"
+    },
+    {
+      "name": "core_and_lever",
+      "pattern": "以.{1,16}为核心.{0,8}以.{1,16}为(抓手|导向|依托|支撑)",
+      "label": "以……为核心，以……为抓手/依托"
+    },
+    {
+      "name": "build_system_pattern",
+      "pattern": "(构建|打造).{1,18}(体系|格局|生态)",
+      "label": "构建……体系 / 打造……格局"
+    },
+    {
+      "name": "strong_support",
+      "pattern": "为.{1,20}提供(有力|坚实|强有力|全方位)(支撑|保障|基础)",
+      "label": "为……提供有力支撑/保障"
+    },
+    {
+      "name": "organic_unity",
+      "pattern": "实现了.{1,20}的有机统一",
+      "label": "实现了……的有机统一"
+    },
+    {
+      "name": "empty_background_opener",
+      "pattern": "(在.{1,18}背景下|随着.{1,20}(不断|快速|蓬勃)发展)",
+      "label": "在……背景下 / 随着……不断发展"
+    }
+  ],
+  "summary_bar_keywords": [
+    "核心结论",
+    "核心洞察",
+    "总结",
+    "小结",
+    "关键发现",
+    "一句话",
+    "价值升华",
+    "核心启示"
+  ],
+  "flowchart_step_keywords": [
+    "步骤",
+    "阶段",
+    "输入",
+    "输出",
+    "采集",
+    "预处理",
+    "提取",
+    "训练",
+    "评估",
+    "推断",
+    "部署",
+    "Step",
+    "Stage",
+    "Input",
+    "Output"
+  ],
+  "decorative_symbols": {
+    "always_info_or_warn": "[★☆🔥💡🎯🚀✨📌⭐✅❌⚡]",
+    "heavy_bullets": "[▪▸▶◆■▲▼]",
+    "circled_numbers": "[①②③④⑤⑥⑦⑧⑨⑩]",
+    "checkmarks": "[✓✔✗✘]",
+    "arrows": "[↑↓→←]"
+  },
+  "exempt_regexes": {
+    "math_factorial": "(?:!=|(?:\\([^()]{1,24}\\)|\\[[^\\[\\]]{1,24}\\])!|(?<![A-Za-z])\\d+!|(?<![A-Za-z])[A-Za-z]!(?![A-Za-z]))",
+    "math_arrow_context": "(?:[A-Za-z0-9\\u0370-\\u03ff)\\]]\\s*[→←]\\s*(?:∞|[A-Za-z0-9\\u0370-\\u03ff(\\[]|\\\\infty)|[→←]\\s*∞)",
+    "metric_arrow_context": "(?:[A-Za-z\\u4e00-\\u9fff0-9%]+\\s*[↑↓]|[↑↓]\\s*[0-9]+\\.?[0-9]*%?)",
+    "quoted_question": "[“\"「『][^”\"」』]{2,80}[？?][”\"」』]"
+  }
+}
